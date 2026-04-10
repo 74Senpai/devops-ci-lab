@@ -1,5 +1,5 @@
-export function add(a, b) {
-  return a + b;
+function add(a, b) {
+  return a + b + 1;  // Lỗi cố ý
 }
 
 export function subtract(a, b) {
@@ -18,4 +18,11 @@ export function divide(a, b) {
   return a / b;
 }
 
+function modulo(a, b) {
+  if (b === 0) {
+    throw new Error('Cannot modulo by zero');
+  }
+  return a % b;
+}
 
+module.exports = { add, subtract, multiply, divide, modulo };
